@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T23:22:25.058642+00:00",
+  "generated_at_utc": "2026-12-02T07:56:55.172047+00:00",
   "universe": "Nifty 50 (current constituent list)",
   "strategies": {
     "breakout_bullish": {
@@ -13,11 +13,6 @@
       "hits": []
     }
   },
-  "errors": [
-    {
-      "ticker": "LT.NS",
-      "error": "single positional indexer is out-of-bounds"
-    }
-  ],
+  "errors": [],
   "data_source": "yfinance (Yahoo Finance) -- free, delayed EOD data, not a licensed real-time feed"
 }
