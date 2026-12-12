@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T03:22:20.719447+00:00",
+  "generated_at_utc": "2026-12-12T03:19:50.134673+00:00",
   "universe": "Nifty 50 (current constituent list)",
   "strategies": {
     "breakout_bullish": {
@@ -13,6 +13,11 @@
       "hits": []
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "ticker": "KOTAKBANK.NS",
+      "error": "single positional indexer is out-of-bounds"
+    }
+  ],
   "data_source": "yfinance (Yahoo Finance) -- free, delayed EOD data, not a licensed real-time feed"
 }
