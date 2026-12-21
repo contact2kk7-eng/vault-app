@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T16:13:09.397147+00:00",
+  "generated_at_utc": "2026-12-21T19:47:58.898296+00:00",
   "universe": "Nifty 50 (current constituent list)",
   "strategies": {
     "breakout_bullish": {
@@ -13,11 +13,6 @@
       "hits": []
     }
   },
-  "errors": [
-    {
-      "ticker": "BAJAJFINSV.NS",
-      "error": "single positional indexer is out-of-bounds"
-    }
-  ],
+  "errors": [],
   "data_source": "yfinance (Yahoo Finance) -- free, delayed EOD data, not a licensed real-time feed"
 }
