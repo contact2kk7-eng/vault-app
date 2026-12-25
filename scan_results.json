@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T17:14:42.121089+00:00",
+  "generated_at_utc": "2026-12-25T17:13:36.957610+00:00",
   "universe": "Nifty 50 (current constituent list)",
   "strategies": {
     "breakout_bullish": {
@@ -15,7 +15,7 @@
   },
   "errors": [
     {
-      "ticker": "EICHERMOT.NS",
+      "ticker": "NESTLEIND.NS",
       "error": "single positional indexer is out-of-bounds"
     }
   ],
