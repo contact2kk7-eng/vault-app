@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T17:13:36.957610+00:00",
+  "generated_at_utc": "2026-12-28T20:48:19.020766+00:00",
   "universe": "Nifty 50 (current constituent list)",
   "strategies": {
     "breakout_bullish": {
@@ -13,11 +13,6 @@
       "hits": []
     }
   },
-  "errors": [
-    {
-      "ticker": "NESTLEIND.NS",
-      "error": "single positional indexer is out-of-bounds"
-    }
-  ],
+  "errors": [],
   "data_source": "yfinance (Yahoo Finance) -- free, delayed EOD data, not a licensed real-time feed"
 }
