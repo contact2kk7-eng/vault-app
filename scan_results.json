@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T17:52:12.787823+00:00",
+  "generated_at_utc": "2027-01-01T18:10:06.183642+00:00",
   "universe": "Nifty 50 (current constituent list)",
   "strategies": {
     "breakout_bullish": {
@@ -15,7 +15,7 @@
   },
   "errors": [
     {
-      "ticker": "ULTRACEMCO.NS",
+      "ticker": "COALINDIA.NS",
       "error": "single positional indexer is out-of-bounds"
     }
   ],
